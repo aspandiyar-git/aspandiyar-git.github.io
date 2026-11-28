@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects – Aspandiyar Kyrgauyl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="index.html"><b>A.</b> Kyrgauyl</a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="kicker">// PROJECTS · GEN1203 ASSIGNMENT 1</p>
+    <h1>My Excel work</h1>
+    <p class="intro">Both pieces come from Assignment 1: a messy Q1 2026 sales export of a practice company, Tulpar Electronics, with four branches. The pictures are screenshots of my own workbook.</p>
+
+    <section class="work">
+      <span class="num">01 / CLEANING LOG</span>
+      <h2>Turning a messy export into clean data</h2>
+      <figure class="shot"><a href="images/cleaning-log.png"><img src="images/cleaning-log.png" width="2104" height="1442" alt="Screenshot of my Log sheet in Excel: ten problems found in the Q1 export, where they were, what I did and why it mattered, with check cells at the bottom showing 59,151,400 KZT clean total versus 59,096,500 typed in the export."></a></figure>
+      <p class="shot-note">Log sheet of my Assignment 1 workbook. Tap the picture to open it full size.</p>
+      <div class="qa">
+        <div class="box"><h3>Question</h3><p>Can this sales export be used as it is, and what is the real Q1 revenue?</p></div>
+        <div class="box"><h3>What I did</h3><p>I listed every problem and fixed it: month label rows, blank rows, 10 spellings of 4 branch names (TRIM and PROPER), dates and prices stored as text, and a typed TOTAL row.</p></div>
+        <div class="box"><h3>What I found</h3><p>One order (ORD-4134) had a missing zero, so the export's own total was 54,900 KZT too low. The correct Q1 revenue is 59,151,400 KZT from 94 orders.</p></div>
+      </div>
+      <div class="chips"><span class="chip">TRIM</span><span class="chip">PROPER</span><span class="chip">Text to Columns</span><span class="chip">ISNUMBER</span><span class="chip">COUNTIF</span></div>
+    </section>
+
+    <section class="work">
+      <span class="num">02 / REPORT + CHART</span>
+      <h2>Q1 revenue by branch and month</h2>
+      <figure class="shot"><a href="images/q1-report-chart.png"><img src="images/q1-report-chart.png" width="2091" height="622" alt="Screenshot of my Report sheet in Excel: revenue by branch and month table, revenue by category table, and a clustered column chart of revenue by branch for January, February and March."></a></figure>
+      <p class="shot-note">Report sheet of my Assignment 1 workbook. Tap the picture to open it full size.</p>
+      <div class="qa">
+        <div class="box"><h3>Question</h3><p>Which branch and which month brought the most revenue, and what should the manager look at?</p></div>
+        <div class="box"><h3>What I did</h3><p>I built a branch-by-month table with SUMIFS, a category table using helper columns made with LEFT and MID, and a clustered column chart.</p></div>
+        <div class="box"><h3>What I found</h3><p>Shymkent was the strongest branch (20.4 million, 34.5%). February was the best month (27.9 million), but the export had a note about unchecked February returns, so I flagged it in my note to the manager.</p></div>
+      </div>
+      <div class="chips"><span class="chip">SUMIFS</span><span class="chip">SUMIF</span><span class="chip">LEFT / MID</span><span class="chip">Column chart</span></div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Aspandiyar Kyrgauyl · Finance, KIMEP University</span>
+      <a href="mailto:Aspandiyar.Kyrgauyl@kimep.kz">Aspandiyar.Kyrgauyl@kimep.kz</a>
+    </div>
+  </footer>
+</body>
+</html>
